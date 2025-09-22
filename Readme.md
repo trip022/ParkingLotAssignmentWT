@@ -46,9 +46,4 @@ Supports Google OAuth2 login for authentication with `USER` and `ADMIN` roles.
 - **Spring Security 6 (OAuth2)**
 - **Spring Data JPA + Hibernate**
 - **H2 Database**
-- **JUnit 5 + Mockito**
-
----
-
-## 📂 Project Structure
 

@@ -1,0 +1,41 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:h2:mem:parkingdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+    ddl-auto: create-drop
+    show-sql: true
+  sql:
+    init:
+      mode: always
+  h2:
+    console:
+      enabled: true
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: 1075194043087-ln6qgpae8aihcsbruobrtd5bi582eaj4.apps.googleusercontent.com
+            client-secret: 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
+            scope:
+              - openid
+              - profile
+              - email
+        provider:
+          google:
+            issuer-uri: https://accounts.google.com
+
+app:
+  default-pricing:
+    bike-first-hours: 1
+    bike-rate-after: 10
+    car-first-hours: 2
+    car-rate-after: 30
+    truck-first-hours: 1
+    truck-rate-after: 50
